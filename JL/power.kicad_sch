@@ -2832,7 +2832,7 @@
     (pin "1" (uuid cbff7b22-2625-4b83-aa91-0f3420ad18f1))
     (pin "2" (uuid 366519e9-3e3f-4b51-9554-46757b86f7b2))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "JP202") (unit 1)
         )
@@ -2857,7 +2857,7 @@
     )
     (pin "1" (uuid e44d5328-4f82-4b2b-9b76-6435cffcebd6))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "#PWR0207") (unit 1)
         )
@@ -2889,7 +2889,7 @@
     (pin "1" (uuid 72a2a488-4389-42c3-87ea-6fb7a1e0aedf))
     (pin "2" (uuid 79cd5723-dade-4460-b5c4-5d4a57201739))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "L203") (unit 1)
         )
@@ -2921,7 +2921,7 @@
     (pin "1" (uuid de24bd25-9216-45db-9fdb-d96e052747bf))
     (pin "2" (uuid eff41a65-c824-4c72-8df7-472c81fd54f7))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "C210") (unit 1)
         )
@@ -2950,7 +2950,7 @@
     (pin "1" (uuid 8b23dc57-ed16-4006-b159-8261c63a053a))
     (pin "2" (uuid 2e9ef2f0-0684-46ac-bb72-3ebf6fea461c))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "C211") (unit 1)
         )
@@ -2975,7 +2975,7 @@
     )
     (pin "1" (uuid fd41a445-ba41-41eb-86e4-3169487f2004))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "#FLG0210") (unit 1)
         )
@@ -3000,7 +3000,7 @@
     )
     (pin "1" (uuid 08615e54-8692-48bc-bb0c-9f0d3fb7e9cd))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "#PWR0211") (unit 1)
         )
@@ -3032,7 +3032,7 @@
     (pin "1" (uuid 4af3c439-0ba8-4404-9430-78c9ac8fe26f))
     (pin "2" (uuid 2752f624-80d7-4710-b2c8-e7f3cb574d34))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "D202") (unit 1)
         )
@@ -3061,7 +3061,7 @@
     (pin "1" (uuid 01596f1a-bf11-4dd2-9a4a-52f52312151e))
     (pin "2" (uuid b6595e52-8615-4a89-95fe-e677a1f1a639))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/4ab1a7d1-754e-4de1-8823-679ecbb750f5"
           (reference "J503") (unit 1)
         )
@@ -3089,7 +3089,7 @@
     )
     (pin "1" (uuid 004292b4-3563-448c-9b41-efb6887868c3))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "#PWR06") (unit 1)
         )
@@ -3114,7 +3114,7 @@
     )
     (pin "1" (uuid 4efd1079-48a1-45d7-b0a1-4c05236e84ee))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "#PWR0232") (unit 1)
         )
@@ -3139,7 +3139,7 @@
     )
     (pin "1" (uuid 96e7ee68-1be1-42be-a6aa-4cc6b3532a5d))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "#FLG0202") (unit 1)
         )
@@ -3164,7 +3164,7 @@
     )
     (pin "1" (uuid 5ebbb4c3-cd5f-4bb0-a31c-8b8696560700))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "#PWR0218") (unit 1)
         )
@@ -3189,7 +3189,7 @@
     )
     (pin "1" (uuid a4db38f7-1253-4239-b009-6a38b4d113f3))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "#PWR0222") (unit 1)
         )
@@ -3218,7 +3218,7 @@
     (pin "1" (uuid 8f497580-eaad-49c9-9d68-b0bb83fdd772))
     (pin "2" (uuid 6205c58a-b4ac-47d5-8e24-8d875ed4ce13))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/4ab1a7d1-754e-4de1-8823-679ecbb750f5"
           (reference "J503") (unit 1)
         )
@@ -3246,7 +3246,7 @@
     )
     (pin "1" (uuid dcc41182-89f2-44e9-94b1-126ee2e1207c))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "#PWR0213") (unit 1)
         )
@@ -3271,7 +3271,7 @@
     )
     (pin "1" (uuid 2bbfe9e7-84a6-4cee-9f4b-b51ab9451bce))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "#PWR0230") (unit 1)
         )
@@ -3300,7 +3300,7 @@
     (pin "1" (uuid 9fab0afe-d267-4a9c-abdd-9ca1e49480c7))
     (pin "2" (uuid c20beb33-3597-4550-8142-a7469624a444))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "C202") (unit 1)
         )
@@ -3325,7 +3325,7 @@
     )
     (pin "1" (uuid d5815bc6-f024-42de-ba7d-fb7a0a554238))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "#PWR0214") (unit 1)
         )
@@ -3358,7 +3358,7 @@
     (pin "2" (uuid ca644810-5164-43a5-a3bc-df41d76f704a))
     (pin "3" (uuid 8bd39b78-28b2-4d84-9891-72d32bb72a90))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "Q201") (unit 1)
         )
@@ -3383,7 +3383,7 @@
     )
     (pin "1" (uuid cc220fd7-3b61-42cd-962c-1d99aefcedbb))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "#PWR05") (unit 1)
         )
@@ -3412,7 +3412,7 @@
     (pin "1" (uuid 229f8dc6-2cd0-4635-88bd-e8db475336d2))
     (pin "2" (uuid d00bfd3d-5136-438e-82dc-8cca4806c66a))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/4ab1a7d1-754e-4de1-8823-679ecbb750f5"
           (reference "J503") (unit 1)
         )
@@ -3444,7 +3444,7 @@
     (pin "1" (uuid 66a8576c-a749-4fa6-a50e-a2a5438f926b))
     (pin "2" (uuid e9cec1a0-d864-403b-b347-c25571b8ceba))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "R204") (unit 1)
         )
@@ -3476,7 +3476,7 @@
     (pin "1" (uuid ab547d8e-36a7-4deb-81f9-b37b0b8be091))
     (pin "2" (uuid 773a95d6-5db6-4d40-b7ec-e8599ed88198))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "R201") (unit 1)
         )
@@ -3501,7 +3501,7 @@
     )
     (pin "1" (uuid c1cd469d-c03a-4ce8-b0f3-c8ed1d90340e))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "#PWR0208") (unit 1)
         )
@@ -3530,7 +3530,7 @@
     (pin "1" (uuid 3d1fc880-b065-43ce-bb19-570e2ae5151a))
     (pin "2" (uuid 4d9c55ed-f4ec-4c2d-afb4-0da334e938ca))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "C204") (unit 1)
         )
@@ -3559,7 +3559,7 @@
     (pin "1" (uuid c8f0f0e9-c5e5-4722-b9c2-ec00ce02f94c))
     (pin "2" (uuid 492e7481-3b0e-4d3e-9a0d-77c2029bd962))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/4ab1a7d1-754e-4de1-8823-679ecbb750f5"
           (reference "J503") (unit 1)
         )
@@ -3573,10 +3573,10 @@
   (symbol (lib_id "Device:L") (at 226.568 86.3219 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 4619d748-4d1a-4fda-8796-709d6b0f8793)
-    (property "Reference" "L201" (at 226.568 81.0175 90)
+    (property "Reference" "L201" (at 226.568 81.28 90)
       (effects (font (size 1.27 1.27)))
     )
-    (property "Value" "4.7uH" (at 226.568 83.5575 90)
+    (property "Value" "47uH" (at 226.568 83.82 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Footprint" "Inductor_SMD:L_Wuerth_MAPI-3015" (at 226.568 86.3219 0)
@@ -3594,7 +3594,7 @@
     (pin "1" (uuid 22efdc0a-9d83-4356-820a-1d8d5a866ce2))
     (pin "2" (uuid afbf6597-b5dc-415f-ba62-50683c35720c))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "L201") (unit 1)
         )
@@ -3619,7 +3619,7 @@
     )
     (pin "1" (uuid d51e12a9-6179-4440-ad2c-dfd4583192dd))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "#PWR0216") (unit 1)
         )
@@ -3644,7 +3644,7 @@
     )
     (pin "1" (uuid 8be2c434-9823-4e7f-a0cc-d1cda6d76356))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "#PWR0209") (unit 1)
         )
@@ -3673,7 +3673,7 @@
     (pin "1" (uuid 8b968830-b077-42fc-a181-c6738680a37b))
     (pin "2" (uuid 6c314a35-b2ec-469a-9bb3-c32a7c079e1d))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/4ab1a7d1-754e-4de1-8823-679ecbb750f5"
           (reference "J503") (unit 1)
         )
@@ -3708,7 +3708,7 @@
     (pin "1" (uuid f5298334-7aa2-4a91-a1f2-14d5a1d6d153))
     (pin "2" (uuid a3a875dc-81f4-4373-9da6-a1bb971917b1))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "C201") (unit 1)
         )
@@ -3733,7 +3733,7 @@
     )
     (pin "1" (uuid 8fc8ad36-3f89-44d8-8a3e-b394a27a0d5f))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "#PWR0201") (unit 1)
         )
@@ -3758,7 +3758,7 @@
     )
     (pin "1" (uuid 7f95ad5a-c60f-4624-94be-bf0a729f98ca))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "#PWR0215") (unit 1)
         )
@@ -3783,7 +3783,7 @@
     )
     (pin "1" (uuid ae08b4a4-a3ba-439d-91b0-3e9251bc35e7))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "#PWR04") (unit 1)
         )
@@ -3827,7 +3827,7 @@
     (pin "9" (uuid 0f7b5d86-8c46-4cfc-91c2-e06a83965067))
     (pin "DAP" (uuid 9d7600e2-f3c1-452c-b777-6a0a5a9aa6c0))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "U201") (unit 1)
         )
@@ -3856,7 +3856,7 @@
     (pin "1" (uuid cb845783-ca30-4abc-995b-d8d54da0a668))
     (pin "2" (uuid f2e5673e-0eeb-4ce8-a7a1-1eb29485ebdb))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "R203") (unit 1)
         )
@@ -3886,7 +3886,7 @@
     (pin "5" (uuid 49227208-d253-4090-8b2d-150ec42e8b17))
     (pin "6" (uuid fc291876-8433-47a4-a6fe-729a245e3b57))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "J1") (unit 1)
         )
@@ -3918,7 +3918,7 @@
     (pin "1" (uuid 542423b5-1682-4d3d-b279-8000850193c3))
     (pin "2" (uuid d43253e5-a7fc-4bde-92f5-7f6c5f7b0a27))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "C205") (unit 1)
         )
@@ -3943,7 +3943,7 @@
     )
     (pin "1" (uuid 722384fb-9a08-4620-9336-14a156566b18))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "#FLG0201") (unit 1)
         )
@@ -3968,7 +3968,7 @@
     )
     (pin "1" (uuid 3ff3fc18-fc7b-4bb1-896a-5eb61f39fb6e))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "#PWR0205") (unit 1)
         )
@@ -3993,7 +3993,7 @@
     )
     (pin "1" (uuid 4cc4b6a8-3707-474a-9b89-8999bd2a4fc4))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "TP203") (unit 1)
         )
@@ -4018,7 +4018,7 @@
     )
     (pin "1" (uuid 0adc68eb-1270-4b1a-9b7c-5236817fe928))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "#PWR0223") (unit 1)
         )
@@ -4048,7 +4048,7 @@
     (pin "2" (uuid 5809d2a7-d306-478c-a508-622dfeaa4ef7))
     (pin "3" (uuid 5bffd1b2-c918-426c-aace-5632f4d26701))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "J203") (unit 1)
         )
@@ -4073,7 +4073,7 @@
     )
     (pin "1" (uuid bca359f2-2c7c-4693-99de-29e4d190ebca))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "#PWR0206") (unit 1)
         )
@@ -4102,7 +4102,7 @@
     (pin "1" (uuid acf0e0b6-ed9a-4b57-b416-cd921dce310f))
     (pin "2" (uuid cc54037b-f5ec-414b-a042-6e62bd551ac2))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "C208") (unit 1)
         )
@@ -4134,7 +4134,7 @@
     (pin "1" (uuid 74f67715-4b10-48f6-941b-1227c8abbded))
     (pin "2" (uuid 5080ed52-310c-4604-9f22-5c3c0c2a44d0))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "C209") (unit 1)
         )
@@ -4166,7 +4166,7 @@
     (pin "1" (uuid 85a8d012-e883-4917-8cda-c0d338acbd53))
     (pin "2" (uuid 64d62787-e28c-4011-bf6d-2556aad96e0e))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "C203") (unit 1)
         )
@@ -4198,7 +4198,7 @@
     (pin "1" (uuid 929dade7-d47c-487b-9782-bbe9ae9a4356))
     (pin "2" (uuid 30e3fbf4-cbac-4f79-be7f-08a9306b17d9))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "C207") (unit 1)
         )
@@ -4227,7 +4227,7 @@
     (pin "1" (uuid 0af738cd-735f-4a25-ba13-5a46a317e0f0))
     (pin "2" (uuid 1d15cbb0-0dce-4e20-8f1a-aa418af16910))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/4ab1a7d1-754e-4de1-8823-679ecbb750f5"
           (reference "J503") (unit 1)
         )
@@ -4259,7 +4259,7 @@
     (pin "1" (uuid 756bfea0-6461-409c-83c7-9049122b55a9))
     (pin "2" (uuid 41fb3899-deaf-4dfb-a069-d31ff2574c7d))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/4ab1a7d1-754e-4de1-8823-679ecbb750f5"
           (reference "J503") (unit 1)
         )
@@ -4291,7 +4291,7 @@
     (pin "1" (uuid 674971ec-c7f9-4dc0-94f8-f8c6b9ce7cd2))
     (pin "2" (uuid f80570e1-675e-4491-8c63-2dc3b88a47fa))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/4ab1a7d1-754e-4de1-8823-679ecbb750f5"
           (reference "SW?") (unit 1)
         )
@@ -4322,7 +4322,7 @@
     )
     (pin "1" (uuid 3bc1784a-c9df-4b99-ac11-1d6b668a7c40))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "#PWR0219") (unit 1)
         )
@@ -4347,7 +4347,7 @@
     )
     (pin "1" (uuid f7c8a108-3e1d-4049-8875-35691b58e31f))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "#PWR0217") (unit 1)
         )
@@ -4372,7 +4372,7 @@
     )
     (pin "1" (uuid 1a54e6ae-3940-4e3f-825f-69871e04e0ee))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "#PWR0221") (unit 1)
         )
@@ -4402,7 +4402,7 @@
     (pin "2" (uuid 7a499673-6eec-426a-919c-cf98a337f193))
     (pin "3" (uuid 69731bb4-8ee2-497d-bea3-7259900998c4))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "J202") (unit 1)
         )
@@ -4431,7 +4431,7 @@
     (pin "1" (uuid 98c97e15-3a97-4ddc-a63d-6f708f4aa957))
     (pin "2" (uuid 367b987d-ee76-4528-bb65-0cfb219ab83a))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "R205") (unit 1)
         )
@@ -4463,7 +4463,7 @@
     (pin "1" (uuid c4c9750b-f11f-497c-9fe2-a899f3170418))
     (pin "2" (uuid 64c87ac9-d625-4eba-96db-1070c943879c))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "L202") (unit 1)
         )
@@ -4488,7 +4488,7 @@
     )
     (pin "1" (uuid 1218b761-fe39-4cfe-983c-c612ac363216))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "#PWR0225") (unit 1)
         )
@@ -4517,7 +4517,7 @@
     (pin "1" (uuid 2060f858-94e6-412d-b8a6-84fc79471b9e))
     (pin "2" (uuid 781993e7-6c25-4eaa-a181-73ff398fbadf))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/4ab1a7d1-754e-4de1-8823-679ecbb750f5"
           (reference "J503") (unit 1)
         )
@@ -4549,7 +4549,7 @@
     (pin "1" (uuid c833cc3e-e268-4d99-b751-9b162513e347))
     (pin "2" (uuid 530406cf-c788-4600-bcb2-730043d7f712))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/4ab1a7d1-754e-4de1-8823-679ecbb750f5"
           (reference "J503") (unit 1)
         )
@@ -4587,7 +4587,7 @@
     (pin "1" (uuid 8bd892ab-35e2-4ed1-adff-9298cf7fe243))
     (pin "2" (uuid acfc31c8-1eef-4b60-bf4b-73545323f2e0))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "D205") (unit 1)
         )
@@ -4612,7 +4612,7 @@
     )
     (pin "1" (uuid 61e849c6-0cd1-4f12-8ab4-f1539d602bb1))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "#PWR03") (unit 1)
         )
@@ -4637,7 +4637,7 @@
     )
     (pin "1" (uuid 0467377e-4a14-46b2-b94a-ae7a0929700a))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "#PWR0204") (unit 1)
         )
@@ -4663,7 +4663,7 @@
     (pin "1" (uuid 337808a5-6aea-441d-9c85-be1870ce60e9))
     (pin "2" (uuid bd09e12a-2eee-4766-a6ae-270041c4c6db))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "JP201") (unit 1)
         )
@@ -4688,7 +4688,7 @@
     )
     (pin "1" (uuid 820b2e98-3761-4634-af48-4305cb1783c8))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "#FLG0207") (unit 1)
         )
@@ -4717,7 +4717,7 @@
     (pin "1" (uuid 396f4344-457b-4bf7-9cf2-82b75d55c26b))
     (pin "2" (uuid fc3e7eaf-634c-4113-bad8-613019132ff4))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "J201") (unit 1)
         )
@@ -4742,7 +4742,7 @@
     )
     (pin "1" (uuid f9e5b94a-18a1-4ad3-8c85-93cfbc6df9ed))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "#FLG0205") (unit 1)
         )
@@ -4767,7 +4767,7 @@
     )
     (pin "1" (uuid f9fed939-90d7-45a6-931a-a43abf889585))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "#PWR0210") (unit 1)
         )
@@ -4792,7 +4792,7 @@
     )
     (pin "1" (uuid 75e9cc36-b550-4c0c-86d7-d72d8481564f))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "#FLG0203") (unit 1)
         )
@@ -4827,7 +4827,7 @@
     (pin "1" (uuid 4b65c7f6-70f4-4f42-950e-70b3a94bea7b))
     (pin "2" (uuid 61520624-7af4-4496-869b-e598df2e906b))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "D204") (unit 1)
         )
@@ -4852,7 +4852,7 @@
     )
     (pin "1" (uuid 20752639-cd6e-4e6d-a435-a05432cf7093))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "#PWR0231") (unit 1)
         )
@@ -4881,7 +4881,7 @@
     (pin "1" (uuid c84b7578-9459-4292-9d83-ca3a2247ef58))
     (pin "2" (uuid bbc45a14-6e85-4a4c-a70a-dd880e0f7ff0))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/4ab1a7d1-754e-4de1-8823-679ecbb750f5"
           (reference "J503") (unit 1)
         )
@@ -4913,7 +4913,7 @@
     (pin "1" (uuid 8a9e299b-dd74-4c42-98cd-5afdcd51834c))
     (pin "2" (uuid b4bf26dd-c4ef-41c0-9680-2dd11fd307c2))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/4ab1a7d1-754e-4de1-8823-679ecbb750f5"
           (reference "J503") (unit 1)
         )
@@ -4945,7 +4945,7 @@
     (pin "1" (uuid c3de965c-0499-45b8-a427-94337e5cf036))
     (pin "2" (uuid 31ac3a1e-20fa-4dec-9bd2-9273840b35f9))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "D201") (unit 1)
         )
@@ -4975,7 +4975,7 @@
     (pin "2" (uuid 0c185851-de2b-404d-80db-6edd9b23bc64))
     (pin "3" (uuid 77145d27-01e5-4775-93d5-f0a5552ad472))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "U202") (unit 1)
         )
@@ -5004,7 +5004,7 @@
     (pin "1" (uuid db437854-5e52-46a5-b94a-f68401a6fa2c))
     (pin "2" (uuid fcf4358e-b081-4b73-97d6-c12ee763c3eb))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/4ab1a7d1-754e-4de1-8823-679ecbb750f5"
           (reference "J503") (unit 1)
         )
@@ -5032,7 +5032,7 @@
     )
     (pin "1" (uuid dcc50a79-9aa2-422e-9c71-a84027ad2322))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "#FLG01") (unit 1)
         )
@@ -5057,7 +5057,7 @@
     )
     (pin "1" (uuid 5a3896de-04ab-4b5b-9a08-5753dd141fab))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "#PWR0202") (unit 1)
         )
@@ -5089,7 +5089,7 @@
     (pin "1" (uuid ff95e3b4-7dce-4543-ae8b-a135a5deaa01))
     (pin "2" (uuid 9529d138-9d07-4f31-a9a1-4f5e79920570))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "R202") (unit 1)
         )
@@ -5118,7 +5118,7 @@
     (pin "1" (uuid 7cf4bba0-c76f-4436-90f3-89b07ea22d14))
     (pin "2" (uuid c96f4066-d0af-42de-9d1f-fcec85129ac9))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/4ab1a7d1-754e-4de1-8823-679ecbb750f5"
           (reference "J503") (unit 1)
         )
@@ -5150,7 +5150,7 @@
     (pin "1" (uuid 69f26bdd-fc80-4b4a-baad-00844ec7d4a3))
     (pin "2" (uuid 6133dc61-dc58-491b-9c3a-4de0699968b9))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/4ab1a7d1-754e-4de1-8823-679ecbb750f5"
           (reference "J503") (unit 1)
         )
@@ -5178,7 +5178,7 @@
     )
     (pin "1" (uuid dfe8662a-2b27-4679-8123-864bdc57d867))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "TP204") (unit 1)
         )
@@ -5203,7 +5203,7 @@
     )
     (pin "1" (uuid 71032c66-cfe7-41d9-a024-a765a4a261ab))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "#PWR0212") (unit 1)
         )
@@ -5235,7 +5235,7 @@
     (pin "1" (uuid d7e08b22-db6d-4088-ae40-1f03311e4967))
     (pin "2" (uuid 1ef6c2db-f290-42de-987c-815aa4518563))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "C206") (unit 1)
         )
@@ -5264,7 +5264,7 @@
     (pin "1" (uuid 0402eb7e-9664-45ef-a0cb-3b283755186c))
     (pin "2" (uuid b95b541f-6582-47de-b39e-647930157ddf))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/4ab1a7d1-754e-4de1-8823-679ecbb750f5"
           (reference "J503") (unit 1)
         )
@@ -5292,7 +5292,7 @@
     )
     (pin "1" (uuid 6c4889a2-74b7-4948-ac93-6ec07c62e1c0))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "#PWR0228") (unit 1)
         )
@@ -5321,7 +5321,7 @@
     (pin "1" (uuid d0302362-02ce-46ab-84ac-493ea417d3cf))
     (pin "2" (uuid e48f5569-9464-4347-9ef6-cda2ac9fe422))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/4ab1a7d1-754e-4de1-8823-679ecbb750f5"
           (reference "J503") (unit 1)
         )
@@ -5349,7 +5349,7 @@
     )
     (pin "1" (uuid 94d609e5-52d3-4c67-8ace-3e9e9e3c790b))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "#FLG0204") (unit 1)
         )
@@ -5374,7 +5374,7 @@
     )
     (pin "1" (uuid 0949565d-41ce-4995-b77e-05cb76408991))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "#PWR0203") (unit 1)
         )
@@ -5406,7 +5406,7 @@
     (pin "1" (uuid 03ada0c1-54bc-447d-843b-9fc25c2a8d84))
     (pin "2" (uuid f1e3d93a-0556-4982-a19f-8d5ee8fb417d))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "D203") (unit 1)
         )
@@ -5431,7 +5431,7 @@
     )
     (pin "1" (uuid 209fa635-caf7-430a-be08-6b2bd82d78dd))
     (instances
-      (project "JL"
+      (project "JL-rev1"
         (path "/e8d2a0ae-54f5-4753-a4f5-19b5588e4151/c33882a1-a761-4ab9-9518-1aa9f47dd20f"
           (reference "#PWR0220") (unit 1)
         )

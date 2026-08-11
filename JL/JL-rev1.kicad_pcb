@@ -15399,7 +15399,7 @@
       (stroke (width 0.05) (type default)) (layer "Edge.Cuts") (tstamp 87ffaf6c-2b4d-4554-b4ad-f1b39e09b67e))
     (fp_arc (start 62.203633 -9.99828) (mid 64.174808 -9.242961) (end 65 -7.3)
       (stroke (width 0.05) (type default)) (layer "Edge.Cuts") (tstamp d9953899-9963-4bc0-81c6-2564fe2afea7))
-    (fp_arc (start 65 42.2) (mid 64.244694 44.171204) (end 62.30172 44.996367)
+    (fp_arc (start 65 42.2) (mid 64.244689 44.171169) (end 62.30172 44.996367)
       (stroke (width 0.05) (type default)) (layer "Edge.Cuts") (tstamp d1b7f73e-46be-4cec-b8f2-e91f424f7da3))
     (fp_line (start -3.712346 15.187654) (end 0.7 19.6)
       (stroke (width 0.05) (type solid)) (layer "F.CrtYd") (tstamp bb4829a4-84d8-44b3-b444-8259805aa585))

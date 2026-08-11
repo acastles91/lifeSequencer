@@ -60,12 +60,7 @@
           "width": 0.261112
         }
       ],
-      "drc_exclusions": [
-        "clearance|320685682|793648023|fa1a86c7-e361-49c8-ac3e-c010141f6b5b|98f816ea-f40d-4e7a-a135-e58f941192e1",
-        "clearance|323185682|788948023|8d97695b-e2a7-41c3-9e69-9d4898e6f1d7|6c3205bf-bf0e-4e68-953f-383842bd392b",
-        "clearance|323185682|789248023|84552dcc-e04b-4421-a111-37119e18d48c|6c3205bf-bf0e-4e68-953f-383842bd392b",
-        "clearance|323435682|793648023|8a5abac2-44e3-456e-b0cc-dcbd18dee978|b90f6cd6-22a9-4542-8c7c-ec6dd461f2c8"
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },
@@ -466,8 +461,8 @@
       "idf": "",
       "netlist": "",
       "specctra_dsn": "",
-      "step": "",
-      "vrml": ""
+      "step": "../../../../3D-EXPORT/module-rev1.step",
+      "vrml": "../../../../3D-EXPORT/module-rev1.wrl"
     },
     "page_layout_descr_file": ""
   },
